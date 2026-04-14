@@ -1144,132 +1144,132 @@
   dependencies:
     "@types/node" "*"
 
-"@wormhole-foundation/sdk-algorand-core@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-algorand-core/-/sdk-algorand-core-4.13.1.tgz#0914649bf4e1d346547a09336f5160d4ccaec158"
-  integrity sha512-y9I3Jt3AsTVbBNbO2Pd9LKQnlaG1/etzKi6Se2bcOS9JlD/muILKubLhmafLgqi13OUQb7bfdlARrfI7/dXW9A==
+"@wormhole-foundation/sdk-algorand-core@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-algorand-core/-/sdk-algorand-core-4.16.0.tgz#a08e32308880ff5a2dd799b79c8a43c043b740db"
+  integrity sha512-zYeiwRc27c0OCSgCOQY0+Ff84ksAuTtzxMFQaVxByTcA9RPwUSDsQQ1veAJki5xXFPIzhLO5Lj4ZIAzI1vZG9w==
   dependencies:
-    "@wormhole-foundation/sdk-algorand" "4.13.1"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-algorand" "4.16.0"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-algorand-tokenbridge@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-algorand-tokenbridge/-/sdk-algorand-tokenbridge-4.13.1.tgz#2c72520080bd64449d4a4483f8c3fc6929c56fd6"
-  integrity sha512-1VEcWdb9khdbD8fl2FlD4285cYzR3XkaZNyfbU+1qtmQ4Us+Xyjg138ESHO/2E+MRaVCtfi0lNvzvhbKs+LkYg==
+"@wormhole-foundation/sdk-algorand-tokenbridge@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-algorand-tokenbridge/-/sdk-algorand-tokenbridge-4.16.0.tgz#1674872f621fc4d3956a42a8dda008cc3c2b52c7"
+  integrity sha512-G56T/QWQ48lnzumaTHoFZhrD8TOkANzI98ENhEOka21XcujaYlSrb4rtxgLA2g1IZFsyZ2F4yxnUPngbofSwyQ==
   dependencies:
-    "@wormhole-foundation/sdk-algorand" "4.13.1"
-    "@wormhole-foundation/sdk-algorand-core" "4.13.1"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-algorand" "4.16.0"
+    "@wormhole-foundation/sdk-algorand-core" "4.16.0"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-algorand@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-algorand/-/sdk-algorand-4.13.1.tgz#4415f95f4bcdb3dac89bf728618f41861f509446"
-  integrity sha512-E7ZItZrddQ8yOUG3rPJ2J4U0Gs9VfzYQ1Omx5Mv8nYxzSbGxU7/au8yZ++iTJNUH5S6jmJHCrkkvBikgE0d45g==
+"@wormhole-foundation/sdk-algorand@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-algorand/-/sdk-algorand-4.16.0.tgz#5d81a977345b2128e5991ab45cde9a330d612628"
+  integrity sha512-4ds2rHAn0MPD+iroZ9bPVp2UiKQfb3y1fnAFrMtf/8d52DSz1x0avWscqIwiiLqbtbafgxmBJMUs0tTGziyfmQ==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
     algosdk "2.7.0"
 
-"@wormhole-foundation/sdk-aptos-cctp@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-aptos-cctp/-/sdk-aptos-cctp-4.13.1.tgz#44e5d721414e3b706edd64536aa9195ad5370218"
-  integrity sha512-k+GU8ti4q5umq8iVW8mv6wLXHRd7PuGfT1Jo9i5EYcamq2+fx9z0TVQIgKUajYhc3nxin5VKcxnqYKCWt4xGYQ==
+"@wormhole-foundation/sdk-aptos-cctp@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-aptos-cctp/-/sdk-aptos-cctp-4.16.0.tgz#73116ffe9c921f76d3ab4a33cf14171851c87e99"
+  integrity sha512-XXWS03hqGCWWkRjBPoRepwviezePUECoOgu9rs5FNiH2esPb8yOe9GnkZTbphrWuCrOUNxFTaKpTG9Des9Nx8w==
   dependencies:
     "@aptos-labs/ts-sdk" "^2.0.0"
-    "@wormhole-foundation/sdk-aptos" "4.13.1"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-aptos" "4.16.0"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-aptos-core@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-aptos-core/-/sdk-aptos-core-4.13.1.tgz#36bc115ec323dc9e5df51f3cd381d37851664573"
-  integrity sha512-UvIB9DmtTHQ8/SkwOiDvHodyozO12vNHq8zydS0K6AB3UUcdjoThqvjhMCGE68wkvipsnHZ9jKWlsZcDQuvY1w==
+"@wormhole-foundation/sdk-aptos-core@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-aptos-core/-/sdk-aptos-core-4.16.0.tgz#f2ca8820d93439cb4baa97b1c6cbe2f1b0059f07"
+  integrity sha512-mWfbqOMW7OJE9Yz51/YRjqIz0Q/lXENFmBnUhu8uAq/uWSg3QnRrVzYf3kaT0vbj4/gB3J6wocHtoaGq328bJg==
   dependencies:
-    "@wormhole-foundation/sdk-aptos" "4.13.1"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-aptos" "4.16.0"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-aptos-tokenbridge@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-aptos-tokenbridge/-/sdk-aptos-tokenbridge-4.13.1.tgz#82a39e0c764c33688435d451b38b6f01d3788eb4"
-  integrity sha512-3moAOYLUjisuhIn8pErd+GneWZibMZmU18XfXogynAKyYB2kglG+Gmh7uz6aXhA2ePk8k/K59IrmJ05weTPBqA==
+"@wormhole-foundation/sdk-aptos-tokenbridge@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-aptos-tokenbridge/-/sdk-aptos-tokenbridge-4.16.0.tgz#49099b44392cd27d86dc35e35ae0e108bf570b15"
+  integrity sha512-jpzgt//ezDhGQtP9JI/isGnY0OUf6ZEjIdLuBHLLeKxB8Dfnl8SZ81HZaql6KFcjRSPkzHH6eL/x08JwHlqKfA==
   dependencies:
-    "@wormhole-foundation/sdk-aptos" "4.13.1"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-aptos" "4.16.0"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-aptos@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-aptos/-/sdk-aptos-4.13.1.tgz#ccee17f12ba85226a81fda0f0202e46e617ca257"
-  integrity sha512-7U04rkmhwvZts26hGiROblNazKKI+W30p4UHdiHg5Tiqql9tEj05xGaH2zHhWzg5vd8W4IPBFA79JfeKclQvtA==
+"@wormhole-foundation/sdk-aptos@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-aptos/-/sdk-aptos-4.16.0.tgz#503c715f247d4f83dcf1ad1ebdc46bc7df3d6c8a"
+  integrity sha512-jtIXcOysuweFkqSYPU1w28wJ6cFQWMif6NTlaH2fdaKa974guLDMwwvk2xJfqtSiln6OTy/NYS0qgvIRqiH0vg==
   dependencies:
     "@aptos-labs/ts-sdk" "^2.0.0"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-base@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-base/-/sdk-base-4.13.1.tgz#df70851d9bb9c7fdc1599c5e7161040f499194ad"
-  integrity sha512-oXZ3Dj7DlnhdHlAfMa4TAMTWRy7nz/FU7hT1/9Nl2v0TwTl2UX2U7u266sboEb4C6damMcMRjXR2P5hDcytw4w==
+"@wormhole-foundation/sdk-base@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-base/-/sdk-base-4.16.0.tgz#9b2bddea37c5f9190bfa0ce577aedb66644e0a76"
+  integrity sha512-OnsFdLbMfQLZz9Bh6eYto6N3S3/Se7ufUyC9xYqwxkzbT9YSTG1pBTJSjIMkbORQMRkZpLmZgoKm26b+gz3GdQ==
   dependencies:
     "@scure/base" "^1.1.3"
     binary-layout "^1.0.3"
 
-"@wormhole-foundation/sdk-btc@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-btc/-/sdk-btc-4.13.1.tgz#27faa808a846c96295617b7abe873376bc28a60e"
-  integrity sha512-5psm/56XIj5z8A69xCekX490qSByGKM/2tM7Dq3wlynNi81XqS9onYOJP63TQn4SG7ZVpeaJTDSbUDuOraPHaw==
+"@wormhole-foundation/sdk-btc@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-btc/-/sdk-btc-4.16.0.tgz#5497c55b5544aa27797d88b6a43a5d186b70df6d"
+  integrity sha512-0yXKeMoPfbmR0G2PURa2rcR6ICmtN07yk71cUly9KZX4GzMzavQ3/S1dp+FftsL+cDent+eLqLxgLmvRYa5icA==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-connect@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-connect/-/sdk-connect-4.13.1.tgz#0a1bfb9f48b5744e1af44b19516ff89fdbf5620d"
-  integrity sha512-ZAgoWGIJ4CXCvu01TaBRSZz5rxMpV8DpCbvkun5y9+aZkvsOuV98R3Se3gglpXQYc7kTrbWagjmFo2xsOXOplA==
+"@wormhole-foundation/sdk-connect@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-connect/-/sdk-connect-4.16.0.tgz#282901c66e350c66f2112bfe20c785cbe46a02f9"
+  integrity sha512-CH4PF5MY5B9L8IvNjgRGDO8d14mQmkc7tS2wHP7k7V0YPVSfkqS93Mxbo1mDoxGymjy0d0oKEatUYC6hFGwtoA==
   dependencies:
-    "@wormhole-foundation/sdk-base" "4.13.1"
-    "@wormhole-foundation/sdk-definitions" "4.13.1"
+    "@wormhole-foundation/sdk-base" "4.16.0"
+    "@wormhole-foundation/sdk-definitions" "4.16.0"
     axios "^1.4.0"
 
-"@wormhole-foundation/sdk-cosmwasm-core@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-cosmwasm-core/-/sdk-cosmwasm-core-4.13.1.tgz#56d14cd55a5209cef8efbd169039fab418c7c328"
-  integrity sha512-8614HBvVMLa90eeW2kDzMWAPHVXibEjgrel7k7N/Kszq/C+8pUimtDXd+4JW5eMuYr8H/6xVxcsKludxHRu0NA==
+"@wormhole-foundation/sdk-cosmwasm-core@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-cosmwasm-core/-/sdk-cosmwasm-core-4.16.0.tgz#005e8e30d5367159cb06f4fde6bd73599008c8f4"
+  integrity sha512-lWR4t2mZlQK2RgRS5ZQ3IQeiheTKpr1/plk3iz2i6Bi+A+5YKjR+Vt3hkSNTWcbThd3fvdNM3kVUKRnDnLNaaw==
   dependencies:
     "@cosmjs/cosmwasm-stargate" "^0.32.0"
     "@cosmjs/stargate" "^0.32.0"
     "@injectivelabs/sdk-ts" "^1.14.13-beta.2"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-cosmwasm" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-cosmwasm" "4.16.0"
 
-"@wormhole-foundation/sdk-cosmwasm-ibc@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-cosmwasm-ibc/-/sdk-cosmwasm-ibc-4.13.1.tgz#4a32259b091ce1e1dbb3def2865c0df7723a56f9"
-  integrity sha512-IwjbPgFcsJg51Iex1ntahRzflBhWNVyQiRsIijkhtsSY6tmuwNmIDr8Q9M/Kd2/eRRAWlZNCYPh8kgwt1Za0Xw==
+"@wormhole-foundation/sdk-cosmwasm-ibc@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-cosmwasm-ibc/-/sdk-cosmwasm-ibc-4.16.0.tgz#c8a5a7f06e3aba79ef7089d441a86f83fa9cb5f8"
+  integrity sha512-Lc23RA/z5+EpxiIo59vbY4BaMRaADzhoCFNmFYkt6D+uRDQ5cuFA/mM0NayxNAb9BAow6a30Vt8dOAOP8Z45zw==
   dependencies:
     "@cosmjs/cosmwasm-stargate" "^0.32.0"
     "@cosmjs/stargate" "^0.32.0"
     "@injectivelabs/sdk-ts" "^1.14.13-beta.2"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-cosmwasm" "4.13.1"
-    "@wormhole-foundation/sdk-cosmwasm-core" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-cosmwasm" "4.16.0"
+    "@wormhole-foundation/sdk-cosmwasm-core" "4.16.0"
     cosmjs-types "^0.9.0"
 
-"@wormhole-foundation/sdk-cosmwasm-tokenbridge@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-cosmwasm-tokenbridge/-/sdk-cosmwasm-tokenbridge-4.13.1.tgz#957aaeee3b184f7c229ea3ccf0336b229b228f6e"
-  integrity sha512-LB1QP0IYvBKNXeQrhYnr8wBc2SE6zwcMaqG6Wy5B8/CWY9tHDL3iK9x1Z2AfB/QENgFyc+U1VI5z9a0LkFEChg==
+"@wormhole-foundation/sdk-cosmwasm-tokenbridge@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-cosmwasm-tokenbridge/-/sdk-cosmwasm-tokenbridge-4.16.0.tgz#28ad9e909937a2be84def23ca49ac4c5cbda441c"
+  integrity sha512-fGTQir8sY1clkja+4Sh1VhIoV69hVrWYqSv3n74mQpAW8VGdESFJ9OF2w56UUobA38Hoa3SbAwx/dtAafkohlQ==
   dependencies:
     "@cosmjs/cosmwasm-stargate" "^0.32.0"
     "@injectivelabs/sdk-ts" "^1.14.13-beta.2"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-cosmwasm" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-cosmwasm" "4.16.0"
 
-"@wormhole-foundation/sdk-cosmwasm@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-cosmwasm/-/sdk-cosmwasm-4.13.1.tgz#3f9e275ac1b249b02437592105203a2a7cd46d62"
-  integrity sha512-NQaSmMeZEwf6h6NYS638DC8RfMzEvAEt8b/a/YvD5HME+ILRrKh9iLEbwboHENDHhYGC03msDJfrXga1hnuydQ==
+"@wormhole-foundation/sdk-cosmwasm@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-cosmwasm/-/sdk-cosmwasm-4.16.0.tgz#7aa76f22101b9130c1e11f0f8ff20952116ea9d0"
+  integrity sha512-h2Qiyusxu7bSWB/rFXVAuOxhcywcE8fkv5ueBHIvUKxLCyuIfAV1xxvhjRrA63nItEeg16nMi3joyEfqivwRGQ==
   dependencies:
     "@cosmjs/cosmwasm-stargate" "^0.32.0"
     "@cosmjs/proto-signing" "^0.32.0"
     "@cosmjs/stargate" "^0.32.0"
     "@injectivelabs/sdk-ts" "^1.14.13-beta.2"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
     cosmjs-types "^0.9.0"
 
 "@wormhole-foundation/sdk-definitions-ntt@4.0.16":
@@ -1277,32 +1277,32 @@
   resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-definitions-ntt/-/sdk-definitions-ntt-4.0.16.tgz#abc8054a1ec89d77660664f22ec5614cf7ee2257"
   integrity sha512-Tl8ApzU/hsN+smdyPkROq030C0qIEw8SvOc+k+yDsXw0Ef0uW7v00HXVFA1ijkATCrPM1Apme3txnJPEZkQ+8Q==
 
-"@wormhole-foundation/sdk-definitions@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-definitions/-/sdk-definitions-4.13.1.tgz#39eb2544a56ddea10cd822a83345d71db636fedb"
-  integrity sha512-/8X1q8zgmPTnjql5aoARpZ4jhdYSccx6pFLboVoJIPUSszSWDaMgUvGX2039mCp7KPGdV8SNMVrAPtR47ipZFA==
+"@wormhole-foundation/sdk-definitions@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-definitions/-/sdk-definitions-4.16.0.tgz#e0122e6144f94c2415932d59ed8fbba1072602f2"
+  integrity sha512-cAl4jK2PnLABITWt4wCLJziqiIjprueHFj+DtycZRrpaEp2PkqWmV+VPpFL9r1OJKNsEV5Zk12yNt5m1PsoAww==
   dependencies:
     "@noble/curves" "^1.4.0"
     "@noble/hashes" "^1.3.1"
-    "@wormhole-foundation/sdk-base" "4.13.1"
+    "@wormhole-foundation/sdk-base" "4.16.0"
 
-"@wormhole-foundation/sdk-evm-cctp@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-cctp/-/sdk-evm-cctp-4.13.1.tgz#891abcc5ccfbba9d0b6979eb96ed1a6b9c9d9e04"
-  integrity sha512-XWtj6Oj56wL9UDGi1kU1FW6g1lcHNdaYBl9aSTMKOQU/kaEYZA4gEJ0gF5n9v2To+ZD7pGq6NRXQOiXYrzgjqg==
+"@wormhole-foundation/sdk-evm-cctp@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-cctp/-/sdk-evm-cctp-4.16.0.tgz#638132d341707849f2946f4faf6e8e87e6b9fa2e"
+  integrity sha512-Xo9INYljvzLpTCh7fdQnlBHKweBc+3USEDh7LHfyNT0nu77bRMYiZNvLOOut+swhQzGL/hcR8M1KAF/sZcgtqw==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-evm" "4.13.1"
-    "@wormhole-foundation/sdk-evm-core" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-evm" "4.16.0"
+    "@wormhole-foundation/sdk-evm-core" "4.16.0"
     ethers "^6.5.1"
 
-"@wormhole-foundation/sdk-evm-core@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-core/-/sdk-evm-core-4.13.1.tgz#63bd251be166ac95fe562848f31f6c5194fb7c2d"
-  integrity sha512-r/FGJYx6r1bhkO29GPG2c0QN0Oy2K+07g2idUWt2RdHWYlkDXgWQmtA04eKgyU5O5jPkXguJu8mA4lrXfyOUMg==
+"@wormhole-foundation/sdk-evm-core@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-core/-/sdk-evm-core-4.16.0.tgz#8b50a9b15b707f8e38610f6450290ea2d7731557"
+  integrity sha512-LjDpKYHGyAbcjWR1kUa398yIPBT5Xt8DIeU8nGXpznY9j84rvdDtaN7k7QUT6JydKvE5aRSEjV1mZbL8V8uzxQ==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-evm" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-evm" "4.16.0"
     ethers "^6.5.1"
 
 "@wormhole-foundation/sdk-evm-ntt@^4.0.16":
@@ -1313,66 +1313,66 @@
     "@wormhole-foundation/sdk-definitions-ntt" "4.0.16"
     ethers "^6.5.1"
 
-"@wormhole-foundation/sdk-evm-portico@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-portico/-/sdk-evm-portico-4.13.1.tgz#c4bed1f881d31a214e20b261d98f4b832e1eb124"
-  integrity sha512-Hs0slWmdcn74nzS3vlaNNPE38opaZew9CvMi476YdOCv6UNUIMTqQiYbJERTiI7X9d7BS+w3CVmORg5njMkwww==
+"@wormhole-foundation/sdk-evm-portico@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-portico/-/sdk-evm-portico-4.16.0.tgz#3507d7bda9274c9d96f4a34d3dfde6b977a78083"
+  integrity sha512-Z1kkikV5JiK2lPWXtJqxCgqjMv4bCE3jR8YlTXst4dMzpuOEe4QIjEYcyC3qKWxIvxU+TMdg0pyk7n7GBvxWFQ==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-evm" "4.13.1"
-    "@wormhole-foundation/sdk-evm-core" "4.13.1"
-    "@wormhole-foundation/sdk-evm-tokenbridge" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-evm" "4.16.0"
+    "@wormhole-foundation/sdk-evm-core" "4.16.0"
+    "@wormhole-foundation/sdk-evm-tokenbridge" "4.16.0"
     ethers "^6.5.1"
 
-"@wormhole-foundation/sdk-evm-tbtc@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-tbtc/-/sdk-evm-tbtc-4.13.1.tgz#d7afe088f6daa08fed8ce80b562f1a0d409be6be"
-  integrity sha512-tj7Ak8m/F3t/B5iWTYGuOMWvSGuum6G1su/NX9w1q3FJvfDRnQXwsZVyw/byCRY7Ovd80PNFNnJlHo1/wpPE9w==
+"@wormhole-foundation/sdk-evm-tbtc@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-tbtc/-/sdk-evm-tbtc-4.16.0.tgz#3381eaa1ac4be9741ff66ba3947a87394464a6cc"
+  integrity sha512-Rrok/b16Fp5gmos6UYCJNsMTgJ2o/pL9L9L7xIo79v3KeoJTWOm5CpVtlEJtriF8rm7wkuilRwoqi6r/HbVYQg==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-evm" "4.13.1"
-    "@wormhole-foundation/sdk-evm-core" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-evm" "4.16.0"
+    "@wormhole-foundation/sdk-evm-core" "4.16.0"
     ethers "^6.5.1"
 
-"@wormhole-foundation/sdk-evm-tokenbridge@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-tokenbridge/-/sdk-evm-tokenbridge-4.13.1.tgz#52b46a06fccaf55a65b9fc1e3a55c7b6ff421e3b"
-  integrity sha512-ctHwgjhC4k9YpSPPwbtvrifmI8gPr2rHsTS9yol5c1iHXKuaYV8TSyFJbJriRYb31Mf8sqeODSDHfTNSrz2GUQ==
+"@wormhole-foundation/sdk-evm-tokenbridge@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm-tokenbridge/-/sdk-evm-tokenbridge-4.16.0.tgz#eb473a49bf8833a0de4b13d2a0a30fa3520981ea"
+  integrity sha512-SrxMjP1N5/MMe/2HnpTWF9VqnBY6qW0LAFqZ1il+B2onpCVzYwRxosCMh7uIpp1MtqAkEFS5M/3LYSytJItD+Q==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-evm" "4.13.1"
-    "@wormhole-foundation/sdk-evm-core" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-evm" "4.16.0"
+    "@wormhole-foundation/sdk-evm-core" "4.16.0"
     ethers "^6.5.1"
 
-"@wormhole-foundation/sdk-evm@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm/-/sdk-evm-4.13.1.tgz#310e19639663a2e4a01fd3bbdd4d6b58ac2fca66"
-  integrity sha512-24jrp8cH9Nlc1laN/TGihOiGkUjlYFVUNhXklHlsmCuzP0G9/mJKde2k9y/4u8qsgI/d3YxRAVscxADez4NqFw==
+"@wormhole-foundation/sdk-evm@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-evm/-/sdk-evm-4.16.0.tgz#396d81f74f8be52b78eadd1ecdabbf9986911992"
+  integrity sha512-tcztVpyHbQXTjRSS/UwQ0O9XnQcl501QJA9JlBhpmgu8abQep59qQ6JS8LMCTAfPxJ8bmVqnxdE6M5sp6PLPwA==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
     ethers "^6.5.1"
 
-"@wormhole-foundation/sdk-solana-cctp@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana-cctp/-/sdk-solana-cctp-4.13.1.tgz#de91a447896bd1a6ababc40d85576e3f098d2bff"
-  integrity sha512-N7jGhD3Fwt9ZKBgx01YOGKPJJyU9jmgP+GdyBG8LVFWhmki1VcKAs7AoijYyWmsUcuSjI2PuvmRvc3wLP0K8aQ==
+"@wormhole-foundation/sdk-solana-cctp@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana-cctp/-/sdk-solana-cctp-4.16.0.tgz#f6c892dc43b77146b91a41c0406bbeb145054e3b"
+  integrity sha512-7Yf9QeYsIEEJEnRhdTr0trcL8R1E37koqSAWU7RlufAgdQ1u7YxI76Ph8VIEtN+N1I8L8XDSB042eRDJZ2S6nA==
   dependencies:
     "@coral-xyz/anchor" "0.29.0"
     "@solana/spl-token" "0.3.9"
     "@solana/web3.js" "^1.95.8"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-solana" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-solana" "4.16.0"
 
-"@wormhole-foundation/sdk-solana-core@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana-core/-/sdk-solana-core-4.13.1.tgz#58e928b647ca6cf98901f890fd447e357be359df"
-  integrity sha512-gcOvdKxMip2uKcgOHgUNH4NuWkw65XPC4hCn84COoglTx0NCQ4XfZARSy16Q14CzQqh/J+xSIpdFk7ER22oB0w==
+"@wormhole-foundation/sdk-solana-core@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana-core/-/sdk-solana-core-4.16.0.tgz#905775c61f39f32e04b94774d0f41df7a4aaa75d"
+  integrity sha512-e069yWvZbLWf7qKjftmLV3LYfRnntDCj29aDxenduUN9EhwkehO/UMILCu7BxRieSOoLAIQep2+7tikfp1MUTQ==
   dependencies:
     "@coral-xyz/anchor" "0.29.0"
     "@coral-xyz/borsh" "0.29.0"
     "@solana/web3.js" "^1.95.8"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-solana" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-solana" "4.16.0"
 
 "@wormhole-foundation/sdk-solana-ntt@^4.0.16":
   version "4.0.16"
@@ -1386,142 +1386,142 @@
     "@wormhole-foundation/sdk-definitions-ntt" "4.0.16"
     bn.js "5.2.1"
 
-"@wormhole-foundation/sdk-solana-tbtc@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana-tbtc/-/sdk-solana-tbtc-4.13.1.tgz#328213aa9423f3bc1778bcc3d85bc67b2efe62a6"
-  integrity sha512-LrqmizRQ7wMstOudGDG/5Bhoeafy9fCk4Fsid/NQ3XKuY+ckvHR9HJUIEvG9Gi/8SdQ3+my8qyXoRAYap7AkpA==
+"@wormhole-foundation/sdk-solana-tbtc@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana-tbtc/-/sdk-solana-tbtc-4.16.0.tgz#de87d26c54afcd888e9a155a3f840264c64915e9"
+  integrity sha512-NvPyDXp9gRRCQ9F/WLn5ULk/BxWOysdLFhRhXVKd7BfWnUdqFiniprJhP2qkg7L6V7v0Y/F30J14kCg682kv4Q==
   dependencies:
     "@coral-xyz/anchor" "0.29.0"
     "@solana/spl-token" "0.3.9"
     "@solana/web3.js" "^1.95.8"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-solana" "4.13.1"
-    "@wormhole-foundation/sdk-solana-core" "4.13.1"
-    "@wormhole-foundation/sdk-solana-tokenbridge" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-solana" "4.16.0"
+    "@wormhole-foundation/sdk-solana-core" "4.16.0"
+    "@wormhole-foundation/sdk-solana-tokenbridge" "4.16.0"
 
-"@wormhole-foundation/sdk-solana-tokenbridge@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana-tokenbridge/-/sdk-solana-tokenbridge-4.13.1.tgz#c4b41f8b6110e58cb1b09873250db4dba743fdab"
-  integrity sha512-jhMVoPxQhmwqvdovqGcZ704+5+ajdRkr+tS6qOZeCwHK6wyBwYjS9sMGRiMyDKuOA2CZ0HpDU4BP6lmzGpd3wg==
+"@wormhole-foundation/sdk-solana-tokenbridge@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana-tokenbridge/-/sdk-solana-tokenbridge-4.16.0.tgz#312fed1453cc9b9620912937a22622863f04f927"
+  integrity sha512-vX2ze0Mu4DPpOGdJZCLdeEHdYqiIQFxIK0FHxuedX/GXkLELGWSntkByD1L+/FVyXo1PBLexg5uwHu8yxqjekw==
   dependencies:
     "@coral-xyz/anchor" "0.29.0"
     "@solana/spl-token" "0.3.9"
     "@solana/web3.js" "^1.95.8"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-solana" "4.13.1"
-    "@wormhole-foundation/sdk-solana-core" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-solana" "4.16.0"
+    "@wormhole-foundation/sdk-solana-core" "4.16.0"
 
-"@wormhole-foundation/sdk-solana@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana/-/sdk-solana-4.13.1.tgz#5c6ed93dee33dd9a87e939e4f7b58ba62a747367"
-  integrity sha512-9gV8qQaEXHYd+WbCx9wn1ZcPslfKGAewV06llrtaLPCTGq1vPA0lPPyeNeEwwrIHsv8aNFABF+Vm17eKWnK1TA==
+"@wormhole-foundation/sdk-solana@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-solana/-/sdk-solana-4.16.0.tgz#094c1f1b36b18d7a0aa2e5883c34d9e8f14996aa"
+  integrity sha512-dbEuRkDoJht7JfiRzQDqv5ay3LgDfGzDJSkkj4zinVTGDr7eKE7xrqBbAaAYLpo1ad9YI2vS98+FKquweW3PvA==
   dependencies:
     "@coral-xyz/anchor" "0.29.0"
     "@coral-xyz/borsh" "0.29.0"
     "@solana/spl-token" "0.3.9"
     "@solana/web3.js" "^1.95.8"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
     rpc-websockets "^7.10.0"
 
-"@wormhole-foundation/sdk-stacks-core@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-stacks-core/-/sdk-stacks-core-4.13.1.tgz#fd0a813784d5bd5fda193e15ab1f2f7e511ef9a8"
-  integrity sha512-ABdTqKkTELiabyLDX1hNDdpFBw15igOPECVw5jqT9VyzVOZQoqJYIB2RASqDWWN0eqVenKmraYdiCh8z0pjKLA==
+"@wormhole-foundation/sdk-stacks-core@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-stacks-core/-/sdk-stacks-core-4.16.0.tgz#825fa7acc73c64b88d5b93117811ed99dcb8ab96"
+  integrity sha512-t4HDnS7ThA42nJRfvk6W6nomT7y8Wkys2R5ttwl6wKGC1Dr2kNI8WjaVWi/j8M6bM+wY8Jn3XSpDZeZUvjt46A==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-stacks" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-stacks" "4.16.0"
 
-"@wormhole-foundation/sdk-stacks@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-stacks/-/sdk-stacks-4.13.1.tgz#7e1b66360246d28286282676b25e2c7ff7a913bd"
-  integrity sha512-ptFhvojQgn/6v+0RMDHj7ti7gz22jiHEKrmtkrANj/PTQDRxzt7tk3w3pBOpClBuZLds/iLkpFyGVCuQKeiU/g==
+"@wormhole-foundation/sdk-stacks@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-stacks/-/sdk-stacks-4.16.0.tgz#31b54d7382fb1860bd366cd04b3d5e8e3046a8dd"
+  integrity sha512-cQn/P4e9Aep6W2vEYVc9T3b/2ynVqvY/A7HsyMtJx7i9vn3TVXOTd9xgDzoHN159//LMtEn/+pzX/ePrKt7n6w==
   dependencies:
     "@stacks/network" "^7.0.2"
     "@stacks/transactions" "^7.1.0"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-sui-cctp@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-sui-cctp/-/sdk-sui-cctp-4.13.1.tgz#5df38d6a915a0707b7c0c4e3f76ed64e48019870"
-  integrity sha512-4SF/tCqPQxK8wnGQmFl28sqt8HdHm5nBCZYeVI+bdtz8KcnBt4B7viG3DQ2T14eqdpVlTc+6GhggDqNx8kMtSA==
+"@wormhole-foundation/sdk-sui-cctp@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-sui-cctp/-/sdk-sui-cctp-4.16.0.tgz#afcc040e28ce5c499eb6178ece13c76ffcf5f6a5"
+  integrity sha512-0ji1yuK3GTLVGeklzh96/lwQTYBYKCqcG3wTztydQL1tFsVup7u/2TpZHDUQVZKIrazXjQZ5AyVRu6TV+e2ngw==
   dependencies:
     "@mysten/sui" "^1.37.2"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-sui" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-sui" "4.16.0"
 
-"@wormhole-foundation/sdk-sui-core@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-sui-core/-/sdk-sui-core-4.13.1.tgz#1bd53401ab4247d35065f017213df3f4a084ec15"
-  integrity sha512-lFR0IuO0EJssv3bJ1+lB+2x+QkOt96md5G+lt/Qbeq2WUEOnk9LTu35oVXdHI9Njzv3Z0JkxPvRzjDuOYkWU4A==
+"@wormhole-foundation/sdk-sui-core@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-sui-core/-/sdk-sui-core-4.16.0.tgz#6d73c8916eda018395ecde225284c02d926f60ca"
+  integrity sha512-j4feCkaSNipBifbiq7rI1wu0TNyNk+m+HATh+9/hQ9DvlCToXmBvOJkoGsOQ/DmR0MBbuyZA0VBSdBMzvXv3Jw==
   dependencies:
     "@mysten/sui" "^1.37.2"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-sui" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-sui" "4.16.0"
 
-"@wormhole-foundation/sdk-sui-tokenbridge@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-sui-tokenbridge/-/sdk-sui-tokenbridge-4.13.1.tgz#09c917e9cd9d8970e98f4d1d9bd78bd513b18e7b"
-  integrity sha512-0+h2TyTylUUiS3u9OephDlEUKy4XMWMqrzgeuM9znnxqZOlI+7ZfR5VJ82ucN1IygFdoikFDxmiPBTptSwJbxQ==
+"@wormhole-foundation/sdk-sui-tokenbridge@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-sui-tokenbridge/-/sdk-sui-tokenbridge-4.16.0.tgz#d0d5b88e94fd5ea7100fbb69a67650e4e233de5e"
+  integrity sha512-y4mFxLf/4ctIYR2JxyIMKspEWLi95ZRD69ecdManD0JyX3qzZr5B+DZRsyjnZ/vyo0Oum6sUDnkgs1lxTKfPbw==
   dependencies:
     "@mysten/sui" "^1.37.2"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-sui" "4.13.1"
-    "@wormhole-foundation/sdk-sui-core" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-sui" "4.16.0"
+    "@wormhole-foundation/sdk-sui-core" "4.16.0"
 
-"@wormhole-foundation/sdk-sui@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-sui/-/sdk-sui-4.13.1.tgz#17ddece69eabf341ca5a0466f41f07ba54d1577a"
-  integrity sha512-GHXSrx6LTLjsqVrNvmvT3Tq6DbSuvsG5MvSlPC7MLC/W0cTVsm2dq5h0lbswLc66WzM4y0AT7knlo+hZL0aTIg==
+"@wormhole-foundation/sdk-sui@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-sui/-/sdk-sui-4.16.0.tgz#2a19004273e143119f616b21d469970fea83cd68"
+  integrity sha512-toYAx6uhLh1a2fBmBkomPry5RnegxWQ/zB5u7zCpZZ5KigF5f4HV+Kvw1B1wjRdn9QPkIwKyNir2a13iibjEcg==
   dependencies:
     "@mysten/sui" "^1.37.2"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
 
-"@wormhole-foundation/sdk-xrpl@4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-xrpl/-/sdk-xrpl-4.13.1.tgz#4b4fc70d735f9466d6c90bf53fb6852f061bbea6"
-  integrity sha512-4JbcVCx8Kqxqn/1Ytugf+J4IduJ0TRdLbdupIIG9mkcIJDvuqYY0/n7apv4tKKwCAQRsQEPF3QaIDeCnSvukhg==
+"@wormhole-foundation/sdk-xrpl@4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk-xrpl/-/sdk-xrpl-4.16.0.tgz#3282a2938f1a421a44074fc51b7156cdc5a2747a"
+  integrity sha512-bPp2WuCe+ZLu9W17faci8vsnzyD0F/39gbRuafBJnq1LYlq9u9Psthe3E7dHMUSWdo7H3N9SDa0Fdc19bf2Jpg==
   dependencies:
-    "@wormhole-foundation/sdk-connect" "4.13.1"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
     xrpl "^4.2.0"
 
-"@wormhole-foundation/sdk@^4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk/-/sdk-4.13.1.tgz#d8a369090b294896a74c8adc59bd1d197336d305"
-  integrity sha512-H0P9/0lNWcPvtb2lEioeZTfuwMlr19Wop8kwrjis1MFT1gDKLTM/NHvWgU6Vx1tXaDDgAyBdQx/0x2SrvlSM4Q==
+"@wormhole-foundation/sdk@^4.16.0":
+  version "4.16.0"
+  resolved "https://registry.yarnpkg.com/@wormhole-foundation/sdk/-/sdk-4.16.0.tgz#b3f92127c7e6b6b0acba90b86b5168449f3a8d73"
+  integrity sha512-IU89jiHq7DQAc+Hg32biVyPauFm0j9UhH6Axi/fnGpU2baU49cUb+IV6YSLKy9EPui3UYroDoBp1L5grFxo1dQ==
   dependencies:
-    "@wormhole-foundation/sdk-algorand" "4.13.1"
-    "@wormhole-foundation/sdk-algorand-core" "4.13.1"
-    "@wormhole-foundation/sdk-algorand-tokenbridge" "4.13.1"
-    "@wormhole-foundation/sdk-aptos" "4.13.1"
-    "@wormhole-foundation/sdk-aptos-cctp" "4.13.1"
-    "@wormhole-foundation/sdk-aptos-core" "4.13.1"
-    "@wormhole-foundation/sdk-aptos-tokenbridge" "4.13.1"
-    "@wormhole-foundation/sdk-base" "4.13.1"
-    "@wormhole-foundation/sdk-btc" "4.13.1"
-    "@wormhole-foundation/sdk-connect" "4.13.1"
-    "@wormhole-foundation/sdk-cosmwasm" "4.13.1"
-    "@wormhole-foundation/sdk-cosmwasm-core" "4.13.1"
-    "@wormhole-foundation/sdk-cosmwasm-ibc" "4.13.1"
-    "@wormhole-foundation/sdk-cosmwasm-tokenbridge" "4.13.1"
-    "@wormhole-foundation/sdk-definitions" "4.13.1"
-    "@wormhole-foundation/sdk-evm" "4.13.1"
-    "@wormhole-foundation/sdk-evm-cctp" "4.13.1"
-    "@wormhole-foundation/sdk-evm-core" "4.13.1"
-    "@wormhole-foundation/sdk-evm-portico" "4.13.1"
-    "@wormhole-foundation/sdk-evm-tbtc" "4.13.1"
-    "@wormhole-foundation/sdk-evm-tokenbridge" "4.13.1"
-    "@wormhole-foundation/sdk-solana" "4.13.1"
-    "@wormhole-foundation/sdk-solana-cctp" "4.13.1"
-    "@wormhole-foundation/sdk-solana-core" "4.13.1"
-    "@wormhole-foundation/sdk-solana-tbtc" "4.13.1"
-    "@wormhole-foundation/sdk-solana-tokenbridge" "4.13.1"
-    "@wormhole-foundation/sdk-stacks" "4.13.1"
-    "@wormhole-foundation/sdk-stacks-core" "4.13.1"
-    "@wormhole-foundation/sdk-sui" "4.13.1"
-    "@wormhole-foundation/sdk-sui-cctp" "4.13.1"
-    "@wormhole-foundation/sdk-sui-core" "4.13.1"
-    "@wormhole-foundation/sdk-sui-tokenbridge" "4.13.1"
-    "@wormhole-foundation/sdk-xrpl" "4.13.1"
+    "@wormhole-foundation/sdk-algorand" "4.16.0"
+    "@wormhole-foundation/sdk-algorand-core" "4.16.0"
+    "@wormhole-foundation/sdk-algorand-tokenbridge" "4.16.0"
+    "@wormhole-foundation/sdk-aptos" "4.16.0"
+    "@wormhole-foundation/sdk-aptos-cctp" "4.16.0"
+    "@wormhole-foundation/sdk-aptos-core" "4.16.0"
+    "@wormhole-foundation/sdk-aptos-tokenbridge" "4.16.0"
+    "@wormhole-foundation/sdk-base" "4.16.0"
+    "@wormhole-foundation/sdk-btc" "4.16.0"
+    "@wormhole-foundation/sdk-connect" "4.16.0"
+    "@wormhole-foundation/sdk-cosmwasm" "4.16.0"
+    "@wormhole-foundation/sdk-cosmwasm-core" "4.16.0"
+    "@wormhole-foundation/sdk-cosmwasm-ibc" "4.16.0"
+    "@wormhole-foundation/sdk-cosmwasm-tokenbridge" "4.16.0"
+    "@wormhole-foundation/sdk-definitions" "4.16.0"
+    "@wormhole-foundation/sdk-evm" "4.16.0"
+    "@wormhole-foundation/sdk-evm-cctp" "4.16.0"
+    "@wormhole-foundation/sdk-evm-core" "4.16.0"
+    "@wormhole-foundation/sdk-evm-portico" "4.16.0"
+    "@wormhole-foundation/sdk-evm-tbtc" "4.16.0"
+    "@wormhole-foundation/sdk-evm-tokenbridge" "4.16.0"
+    "@wormhole-foundation/sdk-solana" "4.16.0"
+    "@wormhole-foundation/sdk-solana-cctp" "4.16.0"
+    "@wormhole-foundation/sdk-solana-core" "4.16.0"
+    "@wormhole-foundation/sdk-solana-tbtc" "4.16.0"
+    "@wormhole-foundation/sdk-solana-tokenbridge" "4.16.0"
+    "@wormhole-foundation/sdk-stacks" "4.16.0"
+    "@wormhole-foundation/sdk-stacks-core" "4.16.0"
+    "@wormhole-foundation/sdk-sui" "4.16.0"
+    "@wormhole-foundation/sdk-sui-cctp" "4.16.0"
+    "@wormhole-foundation/sdk-sui-core" "4.16.0"
+    "@wormhole-foundation/sdk-sui-tokenbridge" "4.16.0"
+    "@wormhole-foundation/sdk-xrpl" "4.16.0"
 
 "@wry/caches@^1.0.0":
   version "1.0.1"
